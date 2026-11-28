@@ -1,0 +1,6 @@
+{
+  "short_name": "web-node-react",
+  "name": "web-node-react",
+  "start_url": ".",
+  "display": "standalone"
+}
